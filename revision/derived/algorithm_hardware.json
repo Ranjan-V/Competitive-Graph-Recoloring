@@ -1,0 +1,9 @@
+{
+  "kind": "algorithm",
+  "pilot": false,
+  "runs": 1440,
+  "seconds": 17.53120109999145,
+  "aggregate_rss_sampled_max_bytes": 436019200,
+  "workers": 2,
+  "threads_per_worker": 1
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "survival",
+  "pilot": false,
+  "rows": 12000,
+  "seconds": 19.708899400007795,
+  "workers": 2,
+  "sample_interval_seconds": 0.1,
+  "aggregate_rss_max_bytes": 434765824,
+  "system_available_bytes": 3554549760
+}

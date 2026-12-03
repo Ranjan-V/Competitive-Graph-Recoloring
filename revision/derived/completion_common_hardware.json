@@ -1,0 +1,10 @@
+{
+  "kind": "common",
+  "pilot": false,
+  "rows": 1152,
+  "seconds": 15.937599900003988,
+  "workers": 2,
+  "sample_interval_seconds": 0.1,
+  "aggregate_rss_max_bytes": 445730816,
+  "system_available_bytes": 3753598976
+}

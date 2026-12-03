@@ -1,0 +1,9 @@
+{
+  "kind": "matched_a",
+  "pilot": false,
+  "runs": 768,
+  "seconds": 10.419650200012256,
+  "aggregate_rss_sampled_max_bytes": 433668096,
+  "workers": 2,
+  "threads_per_worker": 1
+}

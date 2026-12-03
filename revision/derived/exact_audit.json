@@ -1,0 +1,9 @@
+{
+  "config_scheduler_cases": 26676,
+  "graphs": 33,
+  "seconds": 4.168105200005812,
+  "rational_expectations": true,
+  "failures": 0,
+  "survival_horizon": 100,
+  "max_n": 5
+}

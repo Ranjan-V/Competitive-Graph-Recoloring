@@ -1,5 +1,9 @@
 # Competitive Graph Recoloring: Reproducibility Package
 
+For the current v2.0 code-and-data release, use the repository-root README and
+`revision/README.md`. The commands below document the historical simulator and
+earlier analysis workflows.
+
 This repository contains the simulation, deterministic replay, analysis, and
 figure-generation code for the research article *Degree-Corrected Energy
 Relaxation Bounds for Competitive Recoloring on Complex Networks*. It simulates
@@ -145,9 +149,9 @@ python exhaustive_small_graph_check.py `
 ```
 
 The archived release associated with the manuscript is available at
-https://doi.org/10.5281/zenodo.22116965.
+https://doi.org/10.5281/zenodo.22118164. This historical DOI is not the DOI of v2.0.
 
-## Novelty and Acceptance Upgrade
+## Historical v1.1 Analysis
 
 The upgraded manuscript uses one bootstrap convention for both main figures.
 The following command regenerates Figure 1, Figure 2, and Supplementary Tables

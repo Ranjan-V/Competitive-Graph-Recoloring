@@ -1,0 +1,9 @@
+{
+  "kind": "scheduler",
+  "pilot": false,
+  "runs": 4608,
+  "seconds": 232.17830500000855,
+  "aggregate_rss_sampled_max_bytes": 441847808,
+  "workers": 2,
+  "threads_per_worker": 1
+}

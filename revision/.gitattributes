@@ -1,0 +1,4 @@
+# Preserve frozen scientific records and snapshots byte for byte.
+data/** -text whitespace=cr-at-eol
+derived/** -text whitespace=cr-at-eol
+original/** -text whitespace=cr-at-eol,-blank-at-eof

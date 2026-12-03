@@ -1,0 +1,111 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "CPU": "Intel Core i5-12500H",
+  "physical_cores": 12,
+  "logical_cores": 16,
+  "RAM_bytes": 16782307328,
+  "free_RAM_preflight_KiB": 4234676,
+  "workers": 2,
+  "GPU_used": false,
+  "environment": {
+    "networkx": "3.6.1",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.11.1",
+    "psutil": "7.1.3",
+    "matplotlib": "3.10.8"
+  },
+  "studies": {
+    "algorithm_hardware": {
+      "kind": "algorithm",
+      "pilot": false,
+      "runs": 1440,
+      "seconds": 17.53120109999145,
+      "aggregate_rss_sampled_max_bytes": 436019200,
+      "workers": 2,
+      "threads_per_worker": 1
+    },
+    "algorithm_pilot_hardware": {
+      "kind": "algorithm",
+      "pilot": true,
+      "runs": 12,
+      "seconds": 2.357164200002444,
+      "aggregate_rss_sampled_max_bytes": 428101632,
+      "workers": 2,
+      "threads_per_worker": 1
+    },
+    "matched_a_hardware": {
+      "kind": "matched_a",
+      "pilot": false,
+      "runs": 768,
+      "seconds": 10.419650200012256,
+      "aggregate_rss_sampled_max_bytes": 433668096,
+      "workers": 2,
+      "threads_per_worker": 1
+    },
+    "matched_a_pilot_hardware": {
+      "kind": "matched_a",
+      "pilot": true,
+      "runs": 12,
+      "seconds": 2.331185100003495,
+      "aggregate_rss_sampled_max_bytes": 427761664,
+      "workers": 2,
+      "threads_per_worker": 1
+    },
+    "matched_b_hardware": {
+      "kind": "matched_b",
+      "pilot": false,
+      "runs": 1152,
+      "seconds": 15.08381759999611,
+      "aggregate_rss_sampled_max_bytes": 441221120,
+      "workers": 2,
+      "threads_per_worker": 1
+    },
+    "matched_b_pilot_hardware": {
+      "kind": "matched_b",
+      "pilot": true,
+      "runs": 12,
+      "seconds": 2.491541099996539,
+      "aggregate_rss_sampled_max_bytes": 424349696,
+      "workers": 2,
+      "threads_per_worker": 1
+    },
+    "scheduler_hardware": {
+      "kind": "scheduler",
+      "pilot": false,
+      "runs": 4608,
+      "seconds": 232.17830500000855,
+      "aggregate_rss_sampled_max_bytes": 441847808,
+      "workers": 2,
+      "threads_per_worker": 1
+    },
+    "scheduler_pilot_hardware": {
+      "kind": "scheduler",
+      "pilot": true,
+      "runs": 12,
+      "seconds": 8.153962900003535,
+      "aggregate_rss_sampled_max_bytes": 428507136,
+      "workers": 2,
+      "threads_per_worker": 1
+    },
+    "tail_hardware": {
+      "kind": "tail",
+      "pilot": false,
+      "runs": 4800,
+      "seconds": 49.462459699992905,
+      "aggregate_rss_sampled_max_bytes": 427409408,
+      "workers": 2,
+      "threads_per_worker": 1
+    },
+    "tail_pilot_hardware": {
+      "kind": "tail",
+      "pilot": true,
+      "runs": 12,
+      "seconds": 2.279253900007461,
+      "aggregate_rss_sampled_max_bytes": 428560384,
+      "workers": 2,
+      "threads_per_worker": 1
+    }
+  }
+}

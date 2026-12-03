@@ -1,0 +1,10 @@
+{
+  "kind": "runtime",
+  "pilot": false,
+  "rows": 2304,
+  "seconds": 33.92167579999659,
+  "workers": 1,
+  "sample_interval_seconds": 0.1,
+  "aggregate_rss_max_bytes": 291614720,
+  "system_available_bytes": 3884134400
+}

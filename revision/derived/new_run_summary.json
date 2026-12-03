@@ -1,0 +1,22 @@
+{
+  "scheduler": {
+    "rows": 4608,
+    "censored": 0
+  },
+  "tail": {
+    "rows": 4800,
+    "censored": 0
+  },
+  "matched_a": {
+    "rows": 768,
+    "censored": 0
+  },
+  "matched_b": {
+    "rows": 1152,
+    "censored": 0
+  },
+  "algorithm": {
+    "rows": 1440,
+    "censored": 0
+  }
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this version of the software and data when using these materials."
+type: software
+title: "Competitive Graph Recoloring: Extended Relaxation Bounds and Reproducibility"
+version: "v2.0-scientific-reports-revision"
+repository-code: "https://github.com/Ranjan-V/Competitive-Graph-Recoloring"
+url: "https://github.com/Ranjan-V/Competitive-Graph-Recoloring/releases/tag/v2.0-scientific-reports-revision"
+authors:
+  - family-names: "Veerabhadraswamy"
+    given-names: "Ranjan"
+    orcid: "https://orcid.org/0009-0007-5974-6877"
+    affiliation: "School of Computer Science and Engineering, Vellore Institute of Technology (VIT-AP), Andhra Pradesh, India"
+  - family-names: "Emerson"
+    given-names: "Ajith Jubilson"
+    orcid: "https://orcid.org/0000-0001-6677-2917"
+    affiliation: "School of Computer Science and Engineering, Vellore Institute of Technology (VIT-AP), Andhra Pradesh, India"
+keywords:
+  - graph recoloring
+  - complex networks
+  - potential games
+  - relaxation bounds
+  - reproducibility

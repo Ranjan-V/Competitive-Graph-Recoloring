@@ -1,0 +1,20 @@
+{
+  "title": "Competitive Graph Recoloring: Extended Relaxation Bounds and Reproducibility",
+  "upload_type": "software",
+  "description": "Code and data for gain-sensitive relaxation certificates in strict competitive graph recoloring, with finite-state verification, controlled and matched graph experiments, heterogeneous activation, probability-certificate validation, event-driven simulation, and computational-budget comparisons. Includes frozen observations, analysis scripts, dependency versions, seed rules, and reproduction instructions. No article, PDF, or confidential correspondence is included.",
+  "version": "v2.0-scientific-reports-revision",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Veerabhadraswamy, Ranjan",
+      "orcid": "0009-0007-5974-6877",
+      "affiliation": "School of Computer Science and Engineering, Vellore Institute of Technology (VIT-AP), Andhra Pradesh, India"
+    },
+    {
+      "name": "Emerson, Ajith Jubilson",
+      "orcid": "0000-0001-6677-2917",
+      "affiliation": "School of Computer Science and Engineering, Vellore Institute of Technology (VIT-AP), Andhra Pradesh, India"
+    }
+  ],
+  "keywords": ["graph recoloring", "complex networks", "potential games", "relaxation bounds", "reproducibility"]
+}

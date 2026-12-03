@@ -1,0 +1,9 @@
+{
+  "kind": "tail",
+  "pilot": false,
+  "runs": 4800,
+  "seconds": 49.462459699992905,
+  "aggregate_rss_sampled_max_bytes": 427409408,
+  "workers": 2,
+  "threads_per_worker": 1
+}
